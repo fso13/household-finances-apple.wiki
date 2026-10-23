@@ -6,6 +6,7 @@
 - [Данные и бэкапы](Data-and-Backup)
 - [Бюджеты](Budgets)
 - [Цели](Goals)
+- [Свои категории](Custom-Categories)
 - [Тестирование и CI](Testing-and-CI)
 - [Релизы](Releases)
 - [Roadmap](Roadmap)
