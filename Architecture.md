@@ -6,7 +6,7 @@
 
 ```
 Sources/FinancesCore/
-  Models/        модели, Budget, SavingsGoal, ExpenseCategory + каталог
+  Models/        модели, Budget, SavingsGoal, PaymentPeriod, ExpenseCategory + каталог
   Core/          деньги, статистика, бюджеты, цели, категории, ошибки, undo, сохранение
   Backup/        JSON-бэкап и автобэкапы
   ImportExport/  CSV-кодек и импорт
