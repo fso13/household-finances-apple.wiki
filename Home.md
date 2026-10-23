@@ -22,7 +22,7 @@ open "dist/Финансы.app"
 
 - **v1.0.0** — базовое приложение.
 - **v1.0.1** — ✅ модули, 57 тестов, ошибки, восстановление, undo, accessibility, CI.
-- **v1.1** — 🚧 JSON-бэкапы, автобэкапы, импорт CSV, валидация; остались копейки и схема V2.
+- **v1.1** — ✅ JSON-бэкапы, автобэкапы, импорт CSV, валидация, копейки и миграция V1 → V2.
 
 Планы: [ROADMAP.md](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md). Задачи: [Issues](https://github.com/fso13/household-finances-apple/issues). Сайт: [fso13.github.io/household-finances-apple](https://fso13.github.io/household-finances-apple/).
 

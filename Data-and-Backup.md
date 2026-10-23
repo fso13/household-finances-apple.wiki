@@ -3,12 +3,23 @@
 ## Где хранятся данные
 
 ```
-~/Library/Application Support/Finances/Finances.store
+~/Library/Application Support/Finances/FinancesV2.store
 ```
 
-Рядом могут быть `Finances.store-wal` и `Finances.store-shm` — это часть SQLite/SwiftData. Не удаляйте их по отдельности.
+Рядом могут быть `FinancesV2.store-wal` и `FinancesV2.store-shm` — это часть SQLite/SwiftData. Не удаляйте их по отдельности.
 
-Путь задаётся в `AppBootstrap` через `ModelConfiguration("Finances", schema:url:)`.
+## Миграция V1 → V2
+
+При первом запуске после обновления:
+
+- старый `Finances.store` читается отдельным legacy-модулем;
+- данные переносятся в `FinancesV2.store` с деньгами в копейках;
+- старый файл **не удаляется** и остаётся резервной копией;
+- при сбросе старый store архивируется в `Backups/Legacy-…`, чтобы миграция не запускалась снова.
+
+Если миграция не удалась, приложение показывает экран восстановления, а старый store остаётся нетронутым.
+
+Путь задаётся в `AppBootstrap` через `ModelConfiguration("FinancesV2", schema:url:)`.
 
 ## JSON-бэкап
 

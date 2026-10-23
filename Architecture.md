@@ -1,6 +1,6 @@
 # Архитектура
 
-## Текущее состояние (v1.0.1)
+## Текущее состояние (v1.1)
 
 Модульная структура реализована:
 
@@ -20,6 +20,10 @@ Sources/FinancesUI/
   Export/        CSV/JSON-панели
   Debug/         snapshot-раннер (#if DEBUG)
   Views/         экраны и компоненты
+
+Sources/FinancesLegacy/
+  LegacyModels (V1, деньги в Double)
+  LegacyMigration (одноразовый перенос в V2)
 
 Sources/FinancesApp/
   FinancesApp, AppBootstrap (composition root)

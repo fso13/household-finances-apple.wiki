@@ -2,7 +2,7 @@
 
 ## Куда уходят мои данные?
 
-Никуда. Приложение не делает сетевых запросов и не требует аккаунта. Всё лежит в `~/Library/Application Support/Finances/Finances.store`.
+Никуда. Приложение не делает сетевых запросов и не требует аккаунта. Всё лежит в `~/Library/Application Support/Finances/FinancesV2.store`.
 
 ## Есть ли iCloud-синхронизация?
 
