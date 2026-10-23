@@ -4,6 +4,7 @@
 - [Установка и запуск](Getting-Started)
 - [Архитектура](Architecture)
 - [Данные и бэкапы](Data-and-Backup)
+- [Бюджеты](Budgets)
 - [Тестирование и CI](Testing-and-CI)
 - [Релизы](Releases)
 - [Roadmap](Roadmap)
