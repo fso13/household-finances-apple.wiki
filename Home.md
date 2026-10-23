@@ -27,6 +27,7 @@ open "dist/Финансы.app"
 - **v1.3** — ✅ статусы, частичная оплата, календарь, напоминания, окончание и история сумм. Релиз 1.3.0.
 - **v1.4** — ✅ сравнение, диапазон, PDF, печать, дашборд и теги. Релиз 1.4.0.
 - **v1.5** — ✅ правила, импорт CSV/OFX, menu bar, quick input и Shortcuts. Релиз 1.5.0.
+- **v2.0** — 🚧 отчёт по расписанию; iCloud исключён.
 
 Планы: [ROADMAP.md](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md). Задачи: [Issues](https://github.com/fso13/household-finances-apple/issues). Сайт: [fso13.github.io/household-finances-apple](https://fso13.github.io/household-finances-apple/).
 
