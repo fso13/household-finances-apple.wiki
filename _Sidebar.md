@@ -5,6 +5,7 @@
 - [Архитектура](Architecture)
 - [Данные и бэкапы](Data-and-Backup)
 - [Бюджеты](Budgets)
+- [Регулярные платежи](Recurring-Payments)
 - [Цели](Goals)
 - [Свои категории](Custom-Categories)
 - [Тестирование и CI](Testing-and-CI)
