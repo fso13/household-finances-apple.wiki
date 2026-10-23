@@ -11,29 +11,30 @@
 ```bash
 git clone https://github.com/fso13/household-finances-apple.git
 cd household-finances-apple
+swift test
 ./Scripts/package_app.sh
 open "dist/Финансы.app"
 ```
 
 Подробнее: [Установка и запуск](Getting-Started).
 
+## Статус
+
+- **v1.0.0** — базовое приложение.
+- **v1.0.1** — ✅ модули, 57 тестов, ошибки, восстановление, undo, accessibility, CI.
+- **v1.1** — 🚧 JSON-бэкапы, автобэкапы, импорт CSV, валидация; остались копейки и схема V2.
+
+Планы: [ROADMAP.md](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md). Задачи: [Issues](https://github.com/fso13/household-finances-apple/issues). Сайт: [fso13.github.io/household-finances-apple](https://fso13.github.io/household-finances-apple/).
+
 ## Разделы
 
 | Раздел | Что внутри |
 |---|---|
 | [Установка и запуск](Getting-Started) | Требования, сборка, первый запуск, Gatekeeper |
-| [Архитектура](Architecture) | Модели, слои, данные, точки расширения |
-| [Данные и бэкапы](Data-and-Backup) | Где лежит store, экспорт, восстановление |
-| [Тестирование и CI](Testing-and-CI) | Тесты, линт, пайплайны, критерии качества |
+| [Архитектура](Architecture) | Модули, модели, данные, точки расширения |
+| [Данные и бэкапы](Data-and-Backup) | Store, JSON-бэкапы, импорт CSV, восстановление |
+| [Тестирование и CI](Testing-and-CI) | 57 тестов, линт, пайплайны |
 | [Релизы](Releases) | Версионирование, чек-лист, подпись |
 | [Roadmap](Roadmap) | Релизы, бэклог фич и техдолг |
 | [FAQ и приватность](FAQ) | Частые вопросы, ограничения, данные |
 | [Участие](Contributing) | Issues, коммиты, pull request |
-
-## Статус
-
-- **v1.0** — базовое приложение собрано и опубликовано.
-- **v1.0.1** — в работе: тесты, обработка ошибок, CI, доступность.
-- **v1.1** — следующий этап: бэкапы, импорт CSV, миграции и копейки.
-
-Планы и приоритеты: [ROADMAP.md](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md). Задачи: [Issues](https://github.com/fso13/household-finances-apple/issues). Сайт: [fso13.github.io/household-finances-apple](https://fso13.github.io/household-finances-apple/).

@@ -1,20 +1,31 @@
 # Архитектура
 
-## Текущее состояние (v1.0)
+## Текущее состояние (v1.0.1)
 
-Один исполняемый target `Finances`:
+Модульная структура реализована:
 
 ```
-Sources/Finances/
-  App/          FinancesApp, RootView, AppState, SnapshotRunner
-  Models/       SwiftData-модели и перечисления
-  Core/         статистика, форматирование, демо-данные, CSV, запись платежей
-  Views/        экраны и общие компоненты
+Sources/FinancesCore/
+  Models/        модели и перечисления
+  Core/          деньги, статистика, ошибки, undo, сохранение
+  Backup/        JSON-бэкап и автобэкапы
+  ImportExport/  CSV-кодек и импорт
+  Persistence/   SchemaV1 и план миграций
+
+Sources/FinancesUI/
+  App/           RootView, AppState, ErrorCenter, RecoveryView
+  Navigation/    AppRoute
+  Design/        цвета/иконки моделей
+  Data/          срезы для бубликов
+  Export/        CSV/JSON-панели
+  Debug/         snapshot-раннер (#if DEBUG)
+  Views/         экраны и компоненты
+
+Sources/FinancesApp/
+  FinancesApp, AppBootstrap (composition root)
 ```
 
-Это осознанный компромисс первой версии: быстро, но бизнес-логику нельзя импортировать в тесты.
-
-## Целевая архитектура (v1.0.1+)
+## Целевая архитектура (v1.1+)
 
 ```
 FinancesCore
@@ -34,8 +45,8 @@ FinancesUI
 FinancesApp
   composition root, команды меню, deep links, сцены
 
-FinancesSnapshot (debug)
-  offscreen-рендер и golden-снимки
+FinancesUI/Debug
+  snapshot-раннер (DEBUG-only)
 ```
 
 Правила:
