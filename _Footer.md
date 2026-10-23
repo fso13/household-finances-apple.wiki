@@ -1,0 +1,1 @@
+Финансы · [Репозиторий](https://github.com/fso13/household-finances-apple) · [Issues](https://github.com/fso13/household-finances-apple/issues) · [Roadmap](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md) · [Сайт](https://fso13.github.io/household-finances-apple/)

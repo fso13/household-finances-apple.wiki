@@ -1,0 +1,54 @@
+# Релизы
+
+## Версионирование
+
+SemVer: `MAJOR.MINOR.PATCH`, build-номер увеличивается отдельно.
+
+- `1.0.0` — первый публичный релиз;
+- `1.0.1` — исправления и надёжность;
+- `1.1.0` — новые возможности импорта и бэкапов.
+
+Версия попадает в `Info.plist` при упаковке. До автоматизации (issue #10) значения задаются в `Scripts/Info.plist`.
+
+## Локальная сборка
+
+```bash
+./Scripts/package_app.sh
+ditto -c -k --norsrc --noextattr --keepParent   "dist/Финансы.app" "dist/Финансы.zip"
+```
+
+## Чек-лист релиза
+
+- [ ] `swift build` и `swift test` проходят.
+- [ ] Обновлён `CHANGELOG.md`.
+- [ ] Проверены все экраны в светлой и тёмной теме.
+- [ ] Проверен первый запуск (онбординг).
+- [ ] Проверен демо-набор.
+- [ ] Собран `.app` и zip.
+- [ ] Создан git-тег и GitHub Release.
+- [ ] В релизном тексте перечислены изменения и ограничения.
+
+## Подпись
+
+Сейчас используется **ad-hoc** подпись:
+
+```bash
+codesign --force --deep --sign - "dist/Финансы.app"
+```
+
+У проекта нет Developer ID. Нотаризация и hardened runtime отложены до появления Apple Developer Account (issue #19). Gatekeeper может требовать «Открыть» через контекстное меню.
+
+## Будущий пайплайн
+
+`release.yml` по тегу `v*`:
+
+1. собирает release;
+2. упаковывает `.app` и zip;
+3. создаёт GitHub Release;
+4. прикладывает артефакты;
+5. (позже) подписывает и нотаризует.
+
+## Ссылки
+
+- [GitHub Releases](https://github.com/fso13/household-finances-apple/releases)
+- [CHANGELOG](https://github.com/fso13/household-finances-apple/blob/main/CHANGELOG.md)
