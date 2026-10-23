@@ -6,8 +6,8 @@
 
 ```
 Sources/FinancesCore/
-  Models/        модели и перечисления, Budget
-  Core/          деньги, статистика, бюджеты, ошибки, undo, сохранение
+  Models/        модели и перечисления, Budget, SavingsGoal
+  Core/          деньги, статистика, бюджеты, цели, ошибки, undo, сохранение
   Backup/        JSON-бэкап и автобэкапы
   ImportExport/  CSV-кодек и импорт
   Persistence/   SchemaV1 и план миграций
@@ -19,7 +19,7 @@ Sources/FinancesUI/
   Data/          срезы для бубликов
   Export/        CSV/JSON-панели
   Debug/         snapshot-раннер (#if DEBUG)
-  Views/         экраны, бюджеты, компоненты
+  Views/         экраны, бюджеты, цели, компоненты
 
 Sources/FinancesLegacy/
   LegacyModels (V1, деньги в Double)
