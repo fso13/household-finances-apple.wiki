@@ -28,7 +28,7 @@ open "dist/Финансы.app"
 - **v1.4** — ✅ сравнение, диапазон, PDF, печать, дашборд и теги. Релиз 1.4.0.
 - **v1.5** — ✅ правила, импорт CSV/OFX, menu bar, quick input и Shortcuts. Релиз 1.5.0.
 - **v2.0** — ✅ desktop 2.0: CSV, категории, отчёты, DMG. iCloud исключён.
-- **v2.1** — 🚧 раздел «Квартира», импорт/экспорт XLSX.
+- **v2.1** — ✅ раздел «Квартира», XLSX и перенос запаса. Релиз 2.1.0.
 
 Планы: [ROADMAP.md](https://github.com/fso13/household-finances-apple/blob/main/ROADMAP.md). Задачи: [Issues](https://github.com/fso13/household-finances-apple/issues). Сайт: [fso13.github.io/household-finances-apple](https://fso13.github.io/household-finances-apple/).
 

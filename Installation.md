@@ -1,6 +1,6 @@
 # Установка
 
-1. Скачайте `Finances-v2.0.0.dmg` из GitHub Releases.
+1. Скачайте `Finances-v2.1.0.dmg` из GitHub Releases.
 2. Откройте DMG.
 3. Перетащите «Финансы» в папку **Applications**.
 4. Запустите приложение.
